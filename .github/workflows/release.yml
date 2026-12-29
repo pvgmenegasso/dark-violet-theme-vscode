@@ -101,5 +101,5 @@ jobs:
         run: npx vsce publish --no-dependencies --pat ${{ secrets.VSCE_PAT }}
 
       - name: Publish to Open VSX Registry
-        if: inputs.publish_ovsx == 'true'
+        if: inputs.publish_ovsx == true
         run: npx ovsx publish --pat ${{ secrets.OVSX_PAT }}
